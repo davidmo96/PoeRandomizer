@@ -1,0 +1,31 @@
+#main{
+    display: grid;
+    justify-content: center;
+    grid-template-columns: 2, 100px 100px;
+    grid-auto-flow: column;
+    gap: 10px;
+}
+
+.buttons{
+    
+    grid-column-start: 1;
+    grid-column-end: 2;
+    grid-row-start: 3;
+    grid-row-end: 3;
+    height: 40px;
+
+}
+.randomizer{
+    background-color: aqua;
+    align-content: center;
+}
+
+.skills{
+    
+    grid-column-start: 1;
+    grid-column-end: 3;
+    grid-row-start: 3;
+    grid-row-end: 3;
+    height: 40px;
+
+}

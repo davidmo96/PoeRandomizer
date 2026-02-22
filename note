@@ -1,0 +1,40 @@
+
+Backend Setup:
+
+Save a value for baseclass of ascendancy randomly generated. 
+Make a database of all skill gems as objects (someway to automate or get from API?)
+Fill in which class gets it as reward from which quests
+Use those attributes to have random selection function only select from eligable pool
+Addding optional configurations to each run
+
+Backend must learn:
+
+How to save information between sessions, either locally or on server
+Possibly how to get gem info from API? (either wiki, poedb or official game)
+Ordering of functions and the like to make sure everything interacts properly
+
+
+Frontend setup:
+Make a clean way to check which gems you have available (stash tab like graphic?)
+Have skill gem information available on hover or similar (Yoink info from the wiki page)
+Small icon to hower for information on how each part of the website works (for example what is draft mode vs true randomizer)
+
+Frontend must learn:
+Proper on hower function
+
+
+Styling:
+Different backgrounds/theme based on base class?
+Draft mode has gems listed in a card popup style window
+True random has wheel like thing?
+
+Styling must learn: 
+Everything
+
+
+
+Useful links
+
+https://www.pathofexile.com/developer/docs
+https://poedb.tw/us/Quest#QuestReward
+https://docs.google.com/spreadsheets/d/1ip1vjf7-gomKzZOr_AaqV4KpwLZa20h6MQ4qyaezDks/edit?usp=sharing

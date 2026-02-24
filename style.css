@@ -29,3 +29,11 @@
     height: 40px;
 
 }
+
+.SkillGems {
+   grid-column-start: 6;
+    grid-column-end: 6;
+    grid-row-start: 1;
+    grid-row-end: 20;
+    height: 40px; 
+}
